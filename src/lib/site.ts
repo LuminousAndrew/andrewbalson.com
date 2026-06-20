@@ -20,7 +20,7 @@ export const socialLinks = [
   },
   {
     label: "Instagram",
-    href: "https://www.instagram.com/andrewgbalson?igsh=bnRwbGxjbWF5Njdv&utm_source=qr",
+    href: "https://www.instagram.com/andrewbalson28?igsh=bWV1aWlyOHl6ZWpl&utm_source=qr",
     icon: "instagram" as const,
   },
   {
